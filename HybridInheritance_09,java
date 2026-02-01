@@ -1,0 +1,9 @@
+// //  parent
+//      /   \
+// class     class
+//             |
+//           class
+
+public class HybridInheritance{
+
+}
